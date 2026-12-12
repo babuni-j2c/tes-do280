@@ -3,7 +3,7 @@ kind: Deployment
 metadata:
   name: j2c-app
 spec:
-  replicas: 4
+  replicas: 6
   template:
     spec:
       containers:
